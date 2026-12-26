@@ -1,5 +1,7 @@
 # llmdetect
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 [English Documentation](README.md)
 
 **llmdetect** 基于 [B3IT](https://arxiv.org/abs/2305.01320) 统计方法，检测 LLM API 渠道是否在运行原厂模型（套壳检测）。
